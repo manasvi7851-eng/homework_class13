@@ -1,4 +1,6 @@
 import math
-radius = float(input("Enter your radius: "))
-circumference = 2*math.pi*radius
-print(f"The circumference of the circle is {circumference} ")
+def circumference(radius):
+    perimeter = 2*radius*math.pi
+    return perimeter
+num = float(input("Enter your number: "))
+print(f"The circumference is {circumference(num)}")
